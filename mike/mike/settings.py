@@ -21,6 +21,7 @@ ALLOWED_HOSTS = [
     "mikeiv.art",
     "www.mikeiv.art",
     "89.223.68.25",
+    "[2a03:6f01:1:2::284b]",
 ]
 
 ###
